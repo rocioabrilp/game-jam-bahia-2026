@@ -9,6 +9,9 @@
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oy68x"]
 bg_color = Color(0.10747979, 0.107479714, 0.10747973, 0.76862746)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b48dq"]
+bg_color = Color(0.105882354, 0.105882354, 0.105882354, 0.76862746)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_7e1et"]
 animations = [{
 "frames": [{
@@ -60,12 +63,28 @@ grow_horizontal = 2
 theme_override_styles/fill = SubResource("StyleBoxFlat_oy68x")
 show_percentage = false
 
+[node name="Minijuego" type="ProgressBar" parent="Control/CanvasLayer" unique_id=414560035]
+visible = false
+anchors_preset = -1
+anchor_left = 0.1
+anchor_top = 0.926
+anchor_right = 0.9
+anchor_bottom = 0.949
+offset_left = -2.0
+offset_top = -27.0
+offset_right = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/fill = SubResource("StyleBoxFlat_b48dq")
+show_percentage = false
+
 [node name="Jugador" parent="Control" unique_id=495746099 instance=ExtResource("3_dhlm7")]
-position = Vector2(618, 456)
+position = Vector2(595, 446)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=447492160]
 visible = false
-position = Vector2(597, 472)
+texture_filter = 1
+position = Vector2(572, 451)
 sprite_frames = SubResource("SpriteFrames_7e1et")
 animation = &"tecla_e_presionada"
 frame_progress = 0.8706437
