@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://uv63sh33esjp"]
 
 [ext_resource type="Texture2D" uid="uid://bqgju3b6c1vtl" path="res://assets/sprite sheet debbie (128 x 128).png" id="1_16k11"]
+[ext_resource type="Script" uid="uid://5crpaagmbgg2" path="res://scripts/jugador.gd" id="1_omvyu"]
 
 [sub_resource type="Animation" id="Animation_16k11"]
 length = 0.001
@@ -86,7 +87,12 @@ _data = {
 &"caminar_izquierda": SubResource("Animation_7st5j")
 }
 
-[node name="Jugador" type="Node2D" unique_id=1537328604]
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7e1et"]
+radius = 44.0
+height = 124.0
+
+[node name="Jugador" type="CharacterBody2D" unique_id=495746099]
+script = ExtResource("1_omvyu")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1957123097]
 texture_filter = 1
@@ -95,3 +101,6 @@ vframes = 4
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1744521334]
 libraries/ = SubResource("AnimationLibrary_cvhml")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=403877106]
+shape = SubResource("CapsuleShape2D_7e1et")
