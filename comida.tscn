@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cda304p1dblpd"]
+
+[ext_resource type="Script" uid="uid://cqgawg25tvvit" path="res://scripts/comida.gd" id="1_2d4q8"]
+[ext_resource type="Texture2D" uid="uid://cqi52e3ldflrt" path="res://assets/telefono (comer)(64 x 64).png" id="2_v8um7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uj04i"]
+size = Vector2(22.765705, 47.833927)
+
+[node name="Comida" type="Node2D" unique_id=684768666]
+script = ExtResource("1_2d4q8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=38384201]
+texture_filter = 1
+position = Vector2(576, 324)
+texture = ExtResource("2_v8um7")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=255162099]
+position = Vector2(576, 324)
+rotation = -0.106202
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1534979578]
+position = Vector2(1.6343936, -4.223484)
+rotation = 0.8056098
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_uj04i")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

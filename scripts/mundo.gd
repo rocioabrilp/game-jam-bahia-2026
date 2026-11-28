@@ -5,7 +5,7 @@ var juego_actual : Node = null
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	cargar_juego("res://juego_cuidado.tscn")
+	cargar_juego("res://menu_principal.tscn")
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
