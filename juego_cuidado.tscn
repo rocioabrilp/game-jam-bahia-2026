@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://b77xu321jpk7s" path="res://assets/fondo playa (640 x 360).png" id="1_cpb5b"]
 [ext_resource type="Script" uid="uid://boh23sfcgcdr3" path="res://scripts/juego_cuidado.gd" id="1_oy68x"]
 [ext_resource type="PackedScene" uid="uid://uv63sh33esjp" path="res://jugador.tscn" id="3_dhlm7"]
+[ext_resource type="PackedScene" uid="uid://cda304p1dblpd" path="res://comida.tscn" id="4_5h58x"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oy68x"]
 bg_color = Color(0.10747979, 0.107479714, 0.10747973, 0.76862746)
@@ -45,3 +46,6 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_oy68x")
 show_percentage = false
 
 [node name="Jugador" parent="Control" unique_id=495746099 instance=ExtResource("3_dhlm7")]
+
+[node name="Comida" parent="Control" unique_id=684768666 instance=ExtResource("4_5h58x")]
+rotation = 0.0024344134
