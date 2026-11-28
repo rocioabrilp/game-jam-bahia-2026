@@ -6,4 +6,4 @@ func _on_button_2_pressed() -> void:
 
 
 func _on_button_pressed() -> void:
-	print("Botón JUGAR presionado")
+	get_parent().get_parent().cargar_juego("res://juego_cuidado.tscn")
