@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bm4g6hduuj80i"]
+
+[ext_resource type="Texture2D" uid="uid://b77xu321jpk7s" path="res://assets/fondo playa (640 x 360).png" id="1_cpb5b"]
+[ext_resource type="Script" uid="uid://boh23sfcgcdr3" path="res://juego_cuidado.gd" id="1_oy68x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oy68x"]
+bg_color = Color(0.10747979, 0.107479714, 0.10747973, 0.76862746)
+
+[node name="JuegoCuidado" type="Node2D" unique_id=140679609]
+script = ExtResource("1_oy68x")
+
+[node name="Control" type="Control" parent="." unique_id=1958872177]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Control" unique_id=1295816829]
+
+[node name="Fondo" type="TextureRect" parent="Control/CanvasLayer" unique_id=973806532]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_cpb5b")
+
+[node name="ProgressBar" type="ProgressBar" parent="Control/CanvasLayer" unique_id=1689963312]
+anchors_preset = -1
+anchor_left = 0.1
+anchor_top = 0.037
+anchor_right = 0.9
+anchor_bottom = 0.118
+offset_left = -2.0
+offset_right = 2.0
+offset_bottom = 4.0
+grow_horizontal = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_oy68x")
+show_percentage = false
