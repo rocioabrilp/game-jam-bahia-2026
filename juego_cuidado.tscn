@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://b77xu321jpk7s" path="res://assets/fondo playa (640 x 360).png" id="1_cpb5b"]
 [ext_resource type="Script" uid="uid://boh23sfcgcdr3" path="res://scripts/juego_cuidado.gd" id="1_oy68x"]
+[ext_resource type="PackedScene" uid="uid://uv63sh33esjp" path="res://jugador.tscn" id="3_dhlm7"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oy68x"]
 bg_color = Color(0.10747979, 0.107479714, 0.10747973, 0.76862746)
@@ -16,8 +17,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 
 [node name="CanvasLayer" type="CanvasLayer" parent="Control" unique_id=1295816829]
+layer = -1
 
 [node name="Fondo" type="TextureRect" parent="Control/CanvasLayer" unique_id=973806532]
 texture_filter = 1
@@ -40,3 +43,5 @@ offset_bottom = 4.0
 grow_horizontal = 2
 theme_override_styles/fill = SubResource("StyleBoxFlat_oy68x")
 show_percentage = false
+
+[node name="Jugador" parent="Control" unique_id=495746099 instance=ExtResource("3_dhlm7")]
