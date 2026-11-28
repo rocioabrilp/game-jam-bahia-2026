@@ -1,7 +1,7 @@
 extends Node2D
 
 # variables de barra de tiempo
-@onready var barra_tiempo = $Control/CanvasLayer/ProgressBar
+@onready var barra_tiempo = $Control/CanvasLayer/Tiempo
 var tiempo_total = 5.0
 var tiempo_restante
 var estilo_relleno : StyleBoxFlat
