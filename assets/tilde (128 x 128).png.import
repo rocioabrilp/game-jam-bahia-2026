@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brtqsr5c73blt"
-path="res://.godot/imported/tecla e presionada.png-9171e67e5ba43718511e6276e5a688aa.ctex"
+uid="uid://c4bnm3ibyfjl"
+path="res://.godot/imported/tilde (128 x 128).png-9a80878c710935df1f067d5f1139035a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tecla e presionada.png"
-dest_files=["res://.godot/imported/tecla e presionada.png-9171e67e5ba43718511e6276e5a688aa.ctex"]
+source_file="res://assets/tilde (128 x 128).png"
+dest_files=["res://.godot/imported/tilde (128 x 128).png-9a80878c710935df1f067d5f1139035a.ctex"]
 
 [params]
 
