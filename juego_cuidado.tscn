@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bm4g6hduuj80i"]
 
 [ext_resource type="Texture2D" uid="uid://b77xu321jpk7s" path="res://assets/fondo playa (640 x 360).png" id="1_cpb5b"]
-[ext_resource type="Script" uid="uid://boh23sfcgcdr3" path="res://juego_cuidado.gd" id="1_oy68x"]
+[ext_resource type="Script" uid="uid://boh23sfcgcdr3" path="res://scripts/juego_cuidado.gd" id="1_oy68x"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oy68x"]
 bg_color = Color(0.10747979, 0.107479714, 0.10747973, 0.76862746)

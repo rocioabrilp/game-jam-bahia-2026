@@ -22,4 +22,3 @@ func cargar_juego(ruta : String):
 	juego_actual = scene
 	
 	contenedor.add_child(scene)
-	juego_actual.amueblar_habitacion()
