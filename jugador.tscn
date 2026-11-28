@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://uv63sh33esjp"]
+
+[ext_resource type="Texture2D" uid="uid://bqgju3b6c1vtl" path="res://assets/sprite sheet debbie (128 x 128).png" id="1_16k11"]
+
+[sub_resource type="Animation" id="Animation_16k11"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_omvyu"]
+resource_name = "caminar_atras"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="Animation" id="Animation_8o684"]
+resource_name = "caminar_de_frente"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_ukil5"]
+resource_name = "caminar_derecha"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [3]
+}
+
+[sub_resource type="Animation" id="Animation_7st5j"]
+resource_name = "caminar_izquierda"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_cvhml"]
+_data = {
+&"RESET": SubResource("Animation_16k11"),
+&"caminar_atras": SubResource("Animation_omvyu"),
+&"caminar_de_frente": SubResource("Animation_8o684"),
+&"caminar_derecha": SubResource("Animation_ukil5"),
+&"caminar_izquierda": SubResource("Animation_7st5j")
+}
+
+[node name="Jugador" type="Node2D" unique_id=1537328604]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1957123097]
+texture_filter = 1
+texture = ExtResource("1_16k11")
+vframes = 4
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1744521334]
+libraries/ = SubResource("AnimationLibrary_cvhml")
