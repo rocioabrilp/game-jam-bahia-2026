@@ -1,13 +1,10 @@
-<<<<<<< Updated upstream
 [gd_scene format=3 uid="uid://cyoncrv6vgarj"]
 
-[ext_resource type="Texture2D" uid="uid://doy6vl363oay4" path="res://assets/fondo instructivo (128 x 72).png" id="1_uks1w"]
+[ext_resource type="Script" uid="uid://i5pju1vooa4n" path="res://scripts/pantalla_insructivo.gd" id="1_mvb3n"]
+[ext_resource type="Texture2D" uid="uid://bgl5rj5g0pxs3" path="res://assets/fondo instructivo (128 x 72).png" id="1_uks1w"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_omvyu"]
 font_size = 30
-=======
-[gd_scene format=3 uid="uid://bkpc63kviccr6"]
->>>>>>> Stashed changes
 
 [node name="PantallaInsructivo" type="Control" unique_id=479607146]
 layout_mode = 3
@@ -16,10 +13,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_mvb3n")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1665334515]
 
-<<<<<<< Updated upstream
 [node name="Fondo" type="TextureRect" parent="CanvasLayer" unique_id=2138481525]
 texture_filter = 1
 anchors_preset = 15
@@ -67,8 +64,5 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_font_sizes/font_size = 30
 text = "Siguiente"
-=======
-[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=2138481525]
-offset_right = 40.0
-offset_bottom = 40.0
->>>>>>> Stashed changes
+
+[connection signal="button_down" from="CanvasLayer/Button" to="." method="_on_button_button_down"]
