@@ -11,9 +11,9 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		cangrejo_cerca = true
 
 func _process(delta: float) -> void:
-	if cangrejo_cerca and Input.is_action_just_pressed("ui_e") and !tarea_activada:
+	if cangrejo_cerca and Input.is_action_just_pressed("ui_e") and !tarea_activada and !tarea_completada:
 		var juego_actual = get_parent()
-		if juego_actual != null:
+		if juego_actual != null and !juego_actual.activo_minijuego and  juego_actual.puede_iniciar_minijuego:
 			juego_actual.activar_minijuego(id_tarea)
 
 

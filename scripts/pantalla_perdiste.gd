@@ -12,8 +12,7 @@ func _on_menu_pressed() -> void:
 	if juego_actual != null:
 		var mundo = juego_actual.get_parent()
 		if mundo != null:
-			mundo.cargar_juego("res://menu
-			_principal.tscn")
+			mundo.cargar_juego("res://menu_principal.tscn")
 
 func cambiar_imagen(texture_rect: TextureRect, ruta_nueva: String) -> void:
 	texture_rect.texture = load(ruta_nueva)

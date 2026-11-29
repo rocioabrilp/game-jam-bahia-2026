@@ -1,9 +1,13 @@
+<<<<<<< Updated upstream
 [gd_scene format=3 uid="uid://cyoncrv6vgarj"]
 
 [ext_resource type="Texture2D" uid="uid://doy6vl363oay4" path="res://assets/fondo instructivo (128 x 72).png" id="1_uks1w"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_omvyu"]
 font_size = 30
+=======
+[gd_scene format=3 uid="uid://bkpc63kviccr6"]
+>>>>>>> Stashed changes
 
 [node name="PantallaInsructivo" type="Control" unique_id=479607146]
 layout_mode = 3
@@ -15,6 +19,7 @@ grow_vertical = 2
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1665334515]
 
+<<<<<<< Updated upstream
 [node name="Fondo" type="TextureRect" parent="CanvasLayer" unique_id=2138481525]
 texture_filter = 1
 anchors_preset = 15
@@ -62,3 +67,8 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_font_sizes/font_size = 30
 text = "Siguiente"
+=======
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=2138481525]
+offset_right = 40.0
+offset_bottom = 40.0
+>>>>>>> Stashed changes

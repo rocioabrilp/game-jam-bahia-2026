@@ -9,10 +9,11 @@ extends Node2D
 @onready var animacion_tecla_e = $AnimatedSprite2D
 @export var subida_por_toque: float = 12.0      # Cuánto sube cada vez que aprietas la tecla
 @export var velocidad_bajada: float = 25.0      # Cuánto baja por segundo si no haces nada
-var activo_minijuego: bool = true
+var activo_minijuego: bool = false
 var minijuego_terminado: bool = false
 var estilo_relleno_minijuego : StyleBoxFlat
 var id_tarea_actual = ""
+var puede_iniciar_minijuego: bool = true
 
 # variables de barra de tiempo
 @onready var barra_tiempo = $Control/CanvasLayer2/Tiempo
@@ -81,6 +82,8 @@ func _process(delta: float) -> void:
 				elif id_tarea_actual == "dormir":
 					dormir.tarea_completada = true
 					dormir.tilde.visible = true
+			await get_tree().create_timer(0.2).timeout
+			activo_minijuego = false
 
 func actualizar_color_tiempo():
 	if estilo_relleno_tiempo == null:
