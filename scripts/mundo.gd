@@ -2,9 +2,11 @@ extends Node2D
 
 @onready var contenedor = $JuegoActual
 var juego_actual : Node = null
+@onready var audio = $AudioAmbiental
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	audio.play()
 	cargar_juego("res://menu_principal.tscn")
 
 

@@ -1,8 +1,13 @@
 [gd_scene format=3 uid="uid://dtjy6beb0lg4a"]
 
 [ext_resource type="Script" uid="uid://bncwqdxn8wesn" path="res://scripts/mundo.gd" id="1_6ba58"]
+[ext_resource type="AudioStream" uid="uid://tebcj5vh0ymw" path="res://assets/Audio/pluto_wav.wav" id="2_lgngo"]
 
 [node name="Mundo" type="Node2D" unique_id=422261624]
 script = ExtResource("1_6ba58")
 
 [node name="JuegoActual" type="Node2D" parent="." unique_id=1559725465]
+
+[node name="AudioAmbiental" type="AudioStreamPlayer2D" parent="." unique_id=324566886]
+stream = ExtResource("2_lgngo")
+volume_db = 15.0

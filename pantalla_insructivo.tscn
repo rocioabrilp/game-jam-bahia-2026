@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://i5pju1vooa4n" path="res://scripts/pantalla_insructivo.gd" id="1_mvb3n"]
 [ext_resource type="Texture2D" uid="uid://bgl5rj5g0pxs3" path="res://assets/fondo instructivo (128 x 72).png" id="1_uks1w"]
+[ext_resource type="AudioStream" uid="uid://cmfv3dlrrsswv" path="res://assets/Audio/pluck_002.ogg" id="3_y0jb8"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_omvyu"]
 font_size = 30
@@ -38,16 +39,16 @@ offset_right = 505.75
 offset_bottom = 223.5
 grow_horizontal = 2
 grow_vertical = 2
-text = "¡Ayuda a Debbie el a prepararse para la Game Jam! 🦀🎮
+text = "¡Ayuda a Debbie el a prepararse para la Game Jam! 
 La Jam está por empezar y Debbie todavía tiene todo por hacer. 
 El reloj corre: completa su rutina de cuidado antes de que se 
 acabe el tiempo.
 
 Completa las 3 tareas obligatorias antes de que la barra de tiempo 
 llegue a cero:
-• 🍔 Comer: Recarga energías para programar sin parar.
-• 🚿 Bañarse: ¡Hay que llegar impecable al evento!
-• 🛏️ Dormir: Descansa un poco antes de la maratón de código."
+• Comer: Recarga energías para programar sin parar.
+•  Bañarse: ¡Hay que llegar impecable al evento!
+• Dormir: Descansa un poco antes de la maratón de código."
 label_settings = SubResource("LabelSettings_omvyu")
 horizontal_alignment = 1
 
@@ -64,5 +65,8 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_font_sizes/font_size = 30
 text = "Siguiente"
+
+[node name="AudioBoton" type="AudioStreamPlayer2D" parent="." unique_id=858233377]
+stream = ExtResource("3_y0jb8")
 
 [connection signal="button_down" from="CanvasLayer/Button" to="." method="_on_button_button_down"]

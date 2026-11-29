@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cqgawg25tvvit" path="res://scripts/tarea.gd" id="1_s074g"]
 [ext_resource type="Texture2D" uid="uid://mqhvy4mypu26" path="res://assets/madriguera (dormir)(428 x 270).png" id="2_s074g"]
+[ext_resource type="AudioStream" uid="uid://cmfv3dlrrsswv" path="res://assets/Audio/pluck_002.ogg" id="3_ntf1p"]
+[ext_resource type="AudioStream" uid="uid://cnhethq06py5j" path="res://assets/Audio/toggle_002.ogg" id="4_ntf1p"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_uks1w"]
 radius = 55.25
@@ -38,6 +40,12 @@ texture = SubResource("CompressedTexture2D_s074g")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1325348295]
 position = Vector2(-11.5, -73.25)
 shape = SubResource("RectangleShape2D_rw0v7")
+
+[node name="AudioTareaIniciar" type="AudioStreamPlayer2D" parent="." unique_id=962262535]
+stream = ExtResource("3_ntf1p")
+
+[node name="AudioTareaFinalizar" type="AudioStreamPlayer2D" parent="." unique_id=624342095]
+stream = ExtResource("4_ntf1p")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cqgawg25tvvit" path="res://scripts/tarea.gd" id="1_2d4q8"]
 [ext_resource type="Texture2D" uid="uid://cdcndih5fcpsn" path="res://assets/pizza(comer)(64 x 64).png" id="2_2d4q8"]
+[ext_resource type="AudioStream" uid="uid://cmfv3dlrrsswv" path="res://assets/Audio/pluck_002.ogg" id="3_xixxu"]
+[ext_resource type="AudioStream" uid="uid://cnhethq06py5j" path="res://assets/Audio/toggle_002.ogg" id="4_xixxu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8p4gj"]
 size = Vector2(61.632935, 62.871414)
@@ -26,6 +28,12 @@ shape = SubResource("RectangleShape2D_8p4gj")
 [node name="Tilde" type="Sprite2D" parent="." unique_id=2125747678]
 visible = false
 texture = SubResource("CompressedTexture2D_2d4q8")
+
+[node name="AudioTareaIniciar" type="AudioStreamPlayer2D" parent="." unique_id=294973930]
+stream = ExtResource("3_xixxu")
+
+[node name="AudioTareaFinalizar" type="AudioStreamPlayer2D" parent="." unique_id=1781639476]
+stream = ExtResource("4_xixxu")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

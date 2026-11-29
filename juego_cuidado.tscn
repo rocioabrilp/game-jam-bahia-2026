@@ -29,6 +29,12 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uj04i"]
+size = Vector2(20, 648)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p5viw"]
+size = Vector2(1192, 20)
+
 [node name="JuegoCuidado" type="Node2D" unique_id=140679609]
 script = ExtResource("1_oy68x")
 
@@ -106,3 +112,27 @@ scale = Vector2(1.5, 1.5)
 
 [node name="Jugador" parent="." unique_id=495746099 instance=ExtResource("3_dhlm7")]
 position = Vector2(592, 431)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=125872796]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=721893967]
+position = Vector2(-10, 324)
+shape = SubResource("RectangleShape2D_uj04i")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1845027978]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1288465167]
+position = Vector2(1162, 324)
+shape = SubResource("RectangleShape2D_uj04i")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=1457516713]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=765779274]
+position = Vector2(576, -10)
+shape = SubResource("RectangleShape2D_p5viw")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=1858446676]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=1161834339]
+position = Vector2(576, 658)
+shape = SubResource("RectangleShape2D_p5viw")

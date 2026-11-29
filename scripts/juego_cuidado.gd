@@ -76,12 +76,15 @@ func _process(delta: float) -> void:
 				if id_tarea_actual == "comida":
 					comida.tarea_completada = true
 					comida.tilde.visible = true
+					comida.audio_tarea_finalizar.play()
 				elif id_tarea_actual == "baño":
 					baño.tarea_completada = true
 					baño.tilde.visible = true
+					baño.audio_tarea_finalizar.play()
 				elif id_tarea_actual == "dormir":
 					dormir.tarea_completada = true
 					dormir.tilde.visible = true
+					dormir.audio_tarea_finalizar.play()
 			await get_tree().create_timer(0.2).timeout
 			activo_minijuego = false
 

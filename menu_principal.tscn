@@ -1,7 +1,24 @@
 [gd_scene format=3 uid="uid://wcwqtqucin8"]
 
 [ext_resource type="Script" uid="uid://bj0mvhbhmspwp" path="res://scripts/menu_principal.gd" id="1_bj1uy"]
-[ext_resource type="Texture2D" uid="uid://doy6vl363oay4" path="res://assets/fondo instructivo (128 x 72).png" id="2_gmcsc"]
+[ext_resource type="Texture2D" uid="uid://wk8cd1rho6dt" path="res://assets/debbie volando(640 x 320).png" id="2_ul6ys"]
+[ext_resource type="AudioStream" uid="uid://cmfv3dlrrsswv" path="res://assets/Audio/pluck_002.ogg" id="3_ul6ys"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ul6ys"]
+bg_color = Color(0.60150325, 0.8141331, 0.97669584, 0.6117647)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ns3he"]
+bg_color = Color(0.6, 0.8156863, 0.9764706, 0.6117647)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(1, 1, 1, 1)
 
 [node name="MenuPrincipal" type="Control" unique_id=350490863]
 custom_minimum_size = Vector2(200, 60)
@@ -22,20 +39,21 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_gmcsc")
+texture = ExtResource("2_ul6ys")
 
-[node name="Label" type="Label" parent="CanvasLayer" unique_id=1507605107]
+[node name="Titulo" type="Label" parent="CanvasLayer" unique_id=1507605107]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -123.5
-offset_top = 110.0
-offset_right = 123.5
-offset_bottom = 247.0
+offset_left = -257.5
+offset_right = 257.5
+offset_bottom = 137.0
 grow_horizontal = 2
-theme_override_font_sizes/font_size = 48
-text = "Crab to Fly
-"
+theme_override_colors/font_color = Color(0.06666667, 0.28235295, 0.54509807, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 100
+text = "Crab to Fly"
 horizontal_alignment = 1
 
 [node name="Button" type="Button" parent="CanvasLayer" unique_id=677130466]
@@ -51,7 +69,9 @@ offset_right = 100.0
 offset_bottom = 30.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(0.042825058, 0.23895392, 0.36062315, 1)
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_ul6ys")
 text = "Jugar
 "
 
@@ -68,10 +88,34 @@ offset_right = 100.0
 offset_bottom = 130.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(0.043137256, 0.23921569, 0.36078432, 1)
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_ns3he")
 text = "Salir
 
 "
+
+[node name="Creditos" type="Label" parent="CanvasLayer" unique_id=976008209]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.964
+anchor_right = 0.5
+anchor_bottom = 0.964
+offset_left = -339.5
+offset_top = -87.0
+offset_right = 339.5
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.06666667, 0.28235295, 0.54509807, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 30
+text = "Dai Quidel - Programación(Godot)
+Rocio Portada - Programación(Godot) y Arte 2D"
+horizontal_alignment = 1
+
+[node name="AudioBoton" type="AudioStreamPlayer2D" parent="." unique_id=1965974578]
+stream = ExtResource("3_ul6ys")
 
 [connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/Button2" to="." method="_on_button_2_pressed"]

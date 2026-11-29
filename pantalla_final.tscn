@@ -1,10 +1,14 @@
 [gd_scene format=3 uid="uid://cphjgsoesp1vd"]
 
 [ext_resource type="Script" uid="uid://briinj8oy23w5" path="res://scripts/pantalla_perdiste.gd" id="1_kaswv"]
+[ext_resource type="AudioStream" uid="uid://bgb6j81vxhehv" path="res://assets/Audio/question_001.ogg" id="2_sti78"]
+[ext_resource type="AudioStream" uid="uid://c158wy3jyrwxe" path="res://assets/Audio/confirmation_002.ogg" id="3_5f37g"]
+[ext_resource type="AudioStream" uid="uid://cmfv3dlrrsswv" path="res://assets/Audio/pluck_002.ogg" id="3_sti78"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_lauf1"]
 font_size = 150
-font_color = Color(0, 0, 0, 1)
+font_color = Color(0.06666667, 0.28235295, 0.54509807, 1)
+outline_size = 4
 
 [node name="PantallaFinal" type="Control" unique_id=1757591519]
 layout_mode = 3
@@ -33,6 +37,10 @@ offset_left = -298.5
 offset_right = 298.5
 offset_bottom = 205.0
 grow_horizontal = 2
+theme_override_colors/font_color = Color(0.06666667, 0.28235295, 0.54509807, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 21
 label_settings = SubResource("LabelSettings_lauf1")
 
 [node name="Menu" type="Button" parent="CanvasLayer" unique_id=1308106130]
@@ -51,5 +59,14 @@ grow_vertical = 0
 theme_override_font_sizes/font_size = 28
 text = "Volver al menu
 "
+
+[node name="AudioFinalPerdiste" type="AudioStreamPlayer2D" parent="." unique_id=524727643]
+stream = ExtResource("2_sti78")
+
+[node name="AudioBoton" type="AudioStreamPlayer2D" parent="." unique_id=240388233]
+stream = ExtResource("3_sti78")
+
+[node name="AudioFinalGanaste" type="AudioStreamPlayer2D" parent="." unique_id=418712352]
+stream = ExtResource("3_5f37g")
 
 [connection signal="pressed" from="CanvasLayer/Menu" to="." method="_on_menu_pressed"]

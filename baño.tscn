@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://dyga5n5s8830v"]
 
 [ext_resource type="Script" uid="uid://cqgawg25tvvit" path="res://scripts/tarea.gd" id="1_725hp"]
+[ext_resource type="AudioStream" uid="uid://cmfv3dlrrsswv" path="res://assets/Audio/pluck_002.ogg" id="2_synw8"]
+[ext_resource type="AudioStream" uid="uid://cnhethq06py5j" path="res://assets/Audio/toggle_002.ogg" id="3_synw8"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_oyjvr"]
 load_path = "res://.godot/imported/mar (bañarse)(640 x 112).png-caed806aa2d925e6c8da1d7ee6cea6cc.ctex"
@@ -29,6 +31,12 @@ shape = SubResource("RectangleShape2D_jch53")
 [node name="Tilde" type="Sprite2D" parent="." unique_id=472043292]
 visible = false
 texture = SubResource("CompressedTexture2D_725hp")
+
+[node name="AudioTareaIniciar" type="AudioStreamPlayer2D" parent="." unique_id=2134038938]
+stream = ExtResource("2_synw8")
+
+[node name="AudioTareaFinalizar" type="AudioStreamPlayer2D" parent="." unique_id=1780839736]
+stream = ExtResource("3_synw8")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
