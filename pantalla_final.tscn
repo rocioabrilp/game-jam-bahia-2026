@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://cphjgsoesp1vd"]
 
 [ext_resource type="Script" uid="uid://briinj8oy23w5" path="res://scripts/pantalla_perdiste.gd" id="1_kaswv"]
-[ext_resource type="Texture2D" uid="uid://b1vgt6uriugjo" path="res://assets/fondo perdiste(640 x 360).png" id="2_5f37g"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_lauf1"]
 font_size = 150
@@ -25,7 +24,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_5f37g")
 
 [node name="Label" type="Label" parent="CanvasLayer" unique_id=1345543824]
 anchors_preset = 5
@@ -35,10 +33,10 @@ offset_left = -298.5
 offset_right = 298.5
 offset_bottom = 205.0
 grow_horizontal = 2
-text = "Perdiste"
 label_settings = SubResource("LabelSettings_lauf1")
 
 [node name="Menu" type="Button" parent="CanvasLayer" unique_id=1308106130]
+visible = false
 custom_minimum_size = Vector2(200, 60)
 anchors_preset = -1
 anchor_left = 0.5

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://cyoncrv6vgarj"]
+
+[ext_resource type="Texture2D" uid="uid://doy6vl363oay4" path="res://assets/fondo instructivo (128 x 72).png" id="1_uks1w"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_omvyu"]
+font_size = 30
+
+[node name="PantallaInsructivo" type="Control" unique_id=479607146]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1665334515]
+
+[node name="Fondo" type="TextureRect" parent="CanvasLayer" unique_id=2138481525]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_uks1w")
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1241393574]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -505.75
+offset_top = -223.5
+offset_right = 505.75
+offset_bottom = 223.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "¡Ayuda a Debbie el a prepararse para la Game Jam! 🦀🎮
+La Jam está por empezar y Debbie todavía tiene todo por hacer. 
+El reloj corre: completa su rutina de cuidado antes de que se 
+acabe el tiempo.
+
+Completa las 3 tareas obligatorias antes de que la barra de tiempo 
+llegue a cero:
+• 🍔 Comer: Recarga energías para programar sin parar.
+• 🚿 Bañarse: ¡Hay que llegar impecable al evento!
+• 🛏️ Dormir: Descansa un poco antes de la maratón de código."
+label_settings = SubResource("LabelSettings_omvyu")
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=540047610]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.912
+anchor_right = 0.5
+anchor_bottom = 0.934
+offset_left = -40.0
+offset_top = -31.0
+offset_right = 40.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 30
+text = "Siguiente"

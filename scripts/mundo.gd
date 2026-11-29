@@ -22,3 +22,11 @@ func cargar_juego(ruta : String):
 	juego_actual = scene
 	
 	contenedor.add_child(scene)
+
+func final_ganaste():
+	cargar_juego("res://pantalla_final.tscn")
+	juego_actual.final_ganaste()
+
+func final_perdiste():
+	cargar_juego("res://pantalla_final.tscn")
+	juego_actual.final_perdiste()

@@ -1,3 +1,4 @@
+class_name Jugador
 extends CharacterBody2D
 
 @onready var anim = $AnimationPlayer
@@ -16,7 +17,8 @@ func _physics_process(delta: float) -> void:
 		else:
 			# Frena suavemente en ambos ejes (X e Y)
 			velocity = velocity.move_toward(Vector2.ZERO, SPEED)
-		
+	else:
+		velocity = Vector2.ZERO
 	move_and_slide()
 
 func animar_caminata(dir):
@@ -30,3 +32,5 @@ func animar_caminata(dir):
 			anim.play("caminar_de_frente")
 		else:
 			anim.play("caminar_atras")
+
+	

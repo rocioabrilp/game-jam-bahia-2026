@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dyga5n5s8830v"]
+
+[ext_resource type="Script" uid="uid://cqgawg25tvvit" path="res://scripts/tarea.gd" id="1_725hp"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_oyjvr"]
+load_path = "res://.godot/imported/mar (bañarse)(640 x 112).png-caed806aa2d925e6c8da1d7ee6cea6cc.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jch53"]
+size = Vector2(643, 111)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_725hp"]
+load_path = "res://.godot/imported/tilde (128 x 128).png-9a80878c710935df1f067d5f1139035a.ctex"
+
+[node name="Baño" type="Node2D" unique_id=1271810866]
+texture_filter = 1
+script = ExtResource("1_725hp")
+id_tarea = "baño"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1534800419]
+texture_filter = 1
+texture = SubResource("CompressedTexture2D_oyjvr")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=163160887]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=152741266]
+position = Vector2(-0.5, -2.499998)
+shape = SubResource("RectangleShape2D_jch53")
+
+[node name="Tilde" type="Sprite2D" parent="." unique_id=472043292]
+visible = false
+texture = SubResource("CompressedTexture2D_725hp")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

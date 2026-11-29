@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://wcwqtqucin8"]
 
 [ext_resource type="Script" uid="uid://bj0mvhbhmspwp" path="res://scripts/menu_principal.gd" id="1_bj1uy"]
+[ext_resource type="Texture2D" uid="uid://doy6vl363oay4" path="res://assets/fondo instructivo (128 x 72).png" id="2_gmcsc"]
 
 [node name="MenuPrincipal" type="Control" unique_id=350490863]
 custom_minimum_size = Vector2(200, 60)
@@ -13,6 +14,15 @@ grow_vertical = 2
 script = ExtResource("1_bj1uy")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1423013596]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1909263593]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_gmcsc")
 
 [node name="Label" type="Label" parent="CanvasLayer" unique_id=1507605107]
 anchors_preset = 5

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://kbvqpg6kv7vb"]
+
+[ext_resource type="Script" uid="uid://cqgawg25tvvit" path="res://scripts/tarea.gd" id="1_s074g"]
+[ext_resource type="Texture2D" uid="uid://mqhvy4mypu26" path="res://assets/madriguera (dormir)(428 x 270).png" id="2_s074g"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_uks1w"]
+radius = 55.25
+height = 152.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_s074g"]
+load_path = "res://.godot/imported/tilde (128 x 128).png-9a80878c710935df1f067d5f1139035a.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rw0v7"]
+size = Vector2(193, 116.5)
+
+[node name="Dormir" type="Node2D" unique_id=1925290717]
+script = ExtResource("1_s074g")
+id_tarea = "dormir"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1891576653]
+texture_filter = 1
+texture = ExtResource("2_s074g")
+hframes = 2
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1494867754]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=697662122]
+position = Vector2(15, -18)
+shape = SubResource("CapsuleShape2D_uks1w")
+
+[node name="Tilde" type="Sprite2D" parent="." unique_id=1887960057]
+visible = false
+position = Vector2(1, -31)
+texture = SubResource("CompressedTexture2D_s074g")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=379747578]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1325348295]
+position = Vector2(-11.5, -73.25)
+shape = SubResource("RectangleShape2D_rw0v7")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
